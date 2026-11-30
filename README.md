@@ -18,9 +18,18 @@ graduating August 2027; looking for AI systems and agent infrastructure internsh
 - **[backstop](https://github.com/RavaniRoshan/backstop)** — In-process reliability layer for AI SDKs — token budgets, circuit breakers, backpressure; 0.07 ms p50 on the control path against an offline mock transport.
 - **[mini-llm-engine](https://github.com/RavaniRoshan/mini-llm-engine)** — Small-model inference engine — paged KV cache at 86.9% utilisation on a synthetic fragmentation workload, continuous batching, GGUF, OpenAI-compatible serving.
 - **[divya](https://github.com/RavaniRoshan/divya)** — Typed-decision market intelligence — 378 tests, 43 of 43 red-team cases fixed 15 defects, and a simpler engine that beat the recurrent loop (0.558 vs 0.508 at 8.5× cost).
+- **[policyctl](https://github.com/RavaniRoshan/policyctl)** — Provider-agnostic deterministic policy runtime for coding agents — one `.policyctl.yml` enforced inside Claude Code, Codex, Cursor, and CI; `@policyctl/cli` on npm, MIT, under 12 ms per call.
 
 Every number above is measured and reproducible; each repository says how. Where a benchmark
 does not exist, the repository says that too.
+
+## GitHub activity
+
+<div align="center">
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=RavaniRoshan&theme=radical&hide_border=true" height="180" alt="GitHub streak — current streak, longest streak, and total contributions" />
+
+</div>
 
 ## How I work
 
