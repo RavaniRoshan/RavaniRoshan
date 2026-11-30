@@ -27,7 +27,7 @@ does not exist, the repository says that too.
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/RavaniRoshan/github-streak-card/main/assets/streak.svg" alt="GitHub streak card — current and longest streak" width="100%" />
+<img src="https://raw.githubusercontent.com/RavaniRoshan/RavaniRoshan/main/assets/streak.svg" alt="GitHub streak card — current and longest streak" width="100%" />
 
 </div>
 

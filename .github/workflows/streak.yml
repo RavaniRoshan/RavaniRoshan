@@ -1,0 +1,42 @@
+name: Streak card
+
+on:
+  schedule:
+    # Hourly, off-peak minute: GitHub delays or drops runs that cluster at :00.
+    - cron: "23 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: streak-card
+
+jobs:
+  card:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Build the card from the contribution calendar
+        run: node scripts/streak.mjs
+        env:
+          # Personal token, so private contributions count too.
+          GH_TOKEN: ${{ secrets.PROFILE_STATS_TOKEN }}
+
+      - name: Commit if the card changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/streak.svg assets/streak-graffiti.svg
+          if git diff --cached --quiet; then
+            echo "no change"
+            exit 0
+          fi
+          git commit -m "chore: update streak card"
+          git push
