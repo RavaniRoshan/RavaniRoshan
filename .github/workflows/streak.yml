@@ -3,7 +3,7 @@ name: Streak card
 on:
   schedule:
     # Hourly, off-peak minute: GitHub delays or drops runs that cluster at :00.
-    - cron: "23 * * * *"
+    - cron: "*/5 * * * *"
   workflow_dispatch:
 
 permissions:
