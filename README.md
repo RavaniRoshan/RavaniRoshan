@@ -27,7 +27,7 @@ does not exist, the repository says that too.
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=RavaniRoshan&theme=radical&hide_border=true" height="180" alt="GitHub streak — current streak, longest streak, and total contributions" />
+<a href="https://github.com/RavaniRoshan"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FRavaniRoshan%2FRavaniRoshan%2Fmain%2F.github%2Fstreak.json&style=for-the-badge" alt="GitHub streak" /></a>
 
 </div>
 
