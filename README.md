@@ -19,6 +19,8 @@ graduating August 2027; looking for AI systems and agent infrastructure internsh
 - **[mini-llm-engine](https://github.com/RavaniRoshan/mini-llm-engine)** — Small-model inference engine — paged KV cache at 86.9% utilisation on a synthetic fragmentation workload, continuous batching, GGUF, OpenAI-compatible serving.
 - **[divya](https://github.com/RavaniRoshan/divya)** — Typed-decision market intelligence — 378 tests, 43 of 43 red-team cases fixed 15 defects, and a simpler engine that beat the recurrent loop (0.558 vs 0.508 at 8.5× cost).
 - **[policyctl](https://github.com/RavaniRoshan/policyctl)** — Provider-agnostic deterministic policy runtime for coding agents — one `.policyctl.yml` enforced inside Claude Code, Codex, Cursor, and CI; `@policyctl/cli` on npm, MIT, under 12 ms per call.
+- **[undertow](https://github.com/RavaniRoshan/undertow)** — Command-scoped syscall evidence tracer for local Linux builds — ptrace the command you chose, store normalised evidence in SQLite, and get candidate causes, never proven ones. v0.1.0.
+- **[aeris](https://github.com/RavaniRoshan/aeris)** — Independent web browser engine from scratch in Rust — parser, layout, JavaScript engine and sandboxed renderer, no Chromium/WebKit/Gecko/V8 inside; developer preview, loopback only until its online gate is met.
 
 Every number above is measured and reproducible; each repository says how. Where a benchmark
 does not exist, the repository says that too.
